@@ -1,0 +1,13 @@
+{
+"folders": [
+{ "path": "backend" },
+{ "path": "frontend" }
+],
+"settings": {
+"files.exclude": {
+"**/__pycache__": true,
+"**/.venv": true,
+"**/node_modules": true
+}
+}
+}
